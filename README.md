@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Trirope Technology — HRMS UI/UX" />
+</div>
+
 # Trirope Technology — Employee Management System UI/UX Design
 
 ## Project Overview
