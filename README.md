@@ -85,8 +85,7 @@ Delivered complete UI/UX design covering admin workflows, employee records, and 
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #HRMS #AdminDashboard #Figma #ProductDesign #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, HRMS, AdminDashboard, Figma, ProductDesign, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
