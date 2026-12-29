@@ -1,0 +1,17 @@
+{
+  "product": "Trirope Technology Employee Management System (EMS)",
+  "version": "1.0.0",
+  "wcagTarget": "AA",
+  "color": {
+    "bgCanvas": "#F8FAFC",
+    "surfacePanel": "#FFFFFF",
+    "textPrimary": "#0F172A",
+    "textMuted": "#475569",
+    "hrPrimary": "#1D4ED8",
+    "presentGreen": "#047857",
+    "leaveAmber": "#B45309",
+    "absentRose": "#BE123C",
+    "divider": "#E2E8F0"
+  },
+  "roles": ["hr_admin", "department_lead", "employee"]
+}
